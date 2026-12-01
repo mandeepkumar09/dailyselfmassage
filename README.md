@@ -1,85 +1,152 @@
-# 💆 Daily Self Massage – Online Course Platform for Self-Care & Wellness
 
-**Website:** https://dailyselfmassage.com  
-**Technology:** WordPress (Custom Development)
+<div align="left">
 
----
+  <h1>Daily Self Massage</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://dailyselfmassage.com" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Daily Self Massage** is a course-based wellness platform designed to help users learn and practice self-massage techniques for relaxation, stress relief, and long-term well-being.
+  <img src="https://img.shields.io/badge/CMS-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Development-Custom-384656?style=for-the-badge" />
 
-The website focuses on delivering **structured online courses**, supported by calming visuals and a distraction-free learning environment. The goal was to create a smooth and immersive experience that encourages users to integrate self-care practices into their daily routines.
+  <p><strong>Website:</strong> https://dailyselfmassage.com</p>
+  <p><strong>Technology:</strong> WordPress (Custom)</p>
 
----
+</div>
 
-## 🎯 Project Goals
+<hr>
 
-- Present self-massage courses in a clear and engaging format  
-- Create a calm, focused learning experience  
-- Support easy course discovery and access  
-- Build a scalable custom WordPress solution for future courses  
+<h2>Overview</h2>
 
----
+<p>
+  Daily Self Massage is an educational website that aims to educate and enable people to carry out self massage and so benefit their health and wellbeing.
+</p>
 
-## 🚀 Key Features & Custom Development
+<p>
+  The website has been developed to provide a peaceful and undistracted setting for people to easily access and engage with online self massage education. The objective was to provide a seamless and engaging experience and so motivate members to adopt self care into their lives.
+</p>
 
-### 🎓 Course-Focused Content Structure
-- Dedicated sections for self-massage courses  
-- Clear presentation of course benefits and outcomes  
-- Easy navigation between lessons and course materials  
+<hr>
 
-### 🎨 Custom WordPress Design
-- Fully custom WordPress theme development  
-- Design aligned with relaxation and mindfulness principles  
-- Clean layouts that support focused learning  
+<h2>Objectives</h2>
 
-### 🧭 Learning Experience & Navigation
-- Simple and intuitive navigation for course access  
-- Clear calls-to-action for course enrollment  
-- Distraction-free content presentation  
+<ul>
+  <li>Clearly and enticingly showcase self massage education</li>
+  <li>Provide a peaceful and concentrated educational experience</li>
+  <li>Enable straightforward access to education</li>
+  <li>Implement a flexible custom-built WordPress site to allow for future education addition.</li>
+</ul>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised media for fast load times  
-- Lightweight custom code for smooth performance  
+<hr>
 
----
+<h2>Key Features – Custom</h2>
 
-## 🏢 Brand & Platform Context
+<h3>Education</h3>
 
-Daily Self Massage is built around the philosophy of **daily self-care through guided learning**.  
-The platform supports individuals who want structured, easy-to-follow courses that promote relaxation, body awareness, and overall wellness.
+<ul>
+  <li>Areas of the website relating specifically to self massage education.</li>
+  <li>Prominent display of the advantages of self massage.</li>
+  <li>Facilitate effortless movement between lessons and education items.</li>
+</ul>
 
-The website reflects:
-- Calm and trust-based design  
-- Education-first content delivery  
-- Long-term personal well-being  
+<h3>🎨 Design</h3>
 
----
+<ul>
+  <li>Fully custom WordPress theme.</li>
+  <li>Design is based upon ‘relaxation’ and ‘mindfulness’ concepts.</li>
+  <li>Clear designs are used to further concentration.</li>
+</ul>
 
-## 🧰 Technical Stack
+<h3>Navigation & Education</h3>
 
-- **CMS:** WordPress  
-- **Theme:** Custom WordPress theme  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Content Type:** Online Courses & Educational Content  
-- **Performance:** Optimised for speed and mobile usability  
+<ul>
+  <li>Facilitate easy navigation to education.</li>
+  <li>Include prominent buttons to sign-up to education.</li>
+  <li>Undistracted display of education items.</li>
+</ul>
 
----
+<h3>📱 Responsive & Optimised</h3>
 
-## 🎯 Outcome
+<ul>
+  <li>Ensure appropriate, fully-responsive viewing on desktop, tablet and mobile.</li>
+  <li>Optmise media for quick loading speeds.</li>
+  <li>Implement optimised custom code for efficient operation.</li>
+</ul>
 
-The final platform delivers:
+<hr>
 
-- A focused and calming online course experience  
-- Clear presentation of self-massage programs  
-- Improved engagement with educational content  
-- Easy course and content management  
-- A scalable foundation for expanding course offerings  
+<h2>Company & Site Background</h2>
 
----
+<p>
+  Daily Self Massage is based on the idea that people can and should undertake regular self care, underpinned by education.
+</p>
 
-👤 **Author**  
-Developed by **Mandeep Kumar**  
-For portfolio and demonstration purposes.
+<p>
+  The site enables people to access well-structured, easy to understand education to aid their relaxation, body knowledge and general health and wellbeing.
+</p>
+
+<p>It embodies:</p>
+
+<ul>
+  <li>A peaceful and trustworthy design.</li>
+  <li>Prioritisation of education.</li>
+  <li>Ongoing personal health and wellbeing.</li>
+</ul>
+
+<hr>
+
+<h2>Tools Used</h2>
+
+<table>
+  <tr>
+    <td><strong>CMS</strong></td>
+    <td>WordPress</td>
+  </tr>
+  <tr>
+    <td><strong>Theme</strong></td>
+    <td>Custom WordPress theme</td>
+  </tr>
+  <tr>
+    <td><strong>Front-end</strong></td>
+    <td>HTML, CSS, JavaScript</td>
+  </tr>
+  <tr>
+    <td><strong>Content</strong></td>
+    <td>Online education</td>
+  </tr>
+  <tr>
+    <td><strong>Performance</strong></td>
+    <td>Optimised for speed and mobile compatibility.</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>Outcome</h2>
+
+<p>The resulting site provides:</p>
+
+<ul>
+  <li>Concise and peaceful education provision</li>
+  <li>Excellent display of self massage education</li>
+  <li>Increased member engagement with education</li>
+  <li>Straightforward management of education</li>
+  <li>Flexibility for further education addition.</li>
+</ul>
+
+<hr>
+
+<h2>Author</h2>
+
+<p><strong>Mandeep Kumar</strong></p>
+
+<p>(A portfolio and exemplar site).</p>
+
+<hr>
+
+<div align="left">
+  <a href="https://dailyselfmassage.com" target="_blank">
+    <strong>Daily Self Massage – Visit Website ↗</strong>
+  </a>
+</div>
