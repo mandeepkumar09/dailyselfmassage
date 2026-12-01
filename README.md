@@ -7,10 +7,6 @@
     <a href="https://dailyselfmassage.com" target="_blank">🌐 Visit Website</a>
   </p>
 
-  <img src="https://img.shields.io/badge/CMS-WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Development-Custom-384656?style=for-the-badge" />
-
-  <p><strong>Website:</strong> https://dailyselfmassage.com</p>
   <p><strong>Technology:</strong> WordPress (Custom)</p>
 
 </div>
